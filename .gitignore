@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+terraform.tfvars
+
+# Kubernetes / Helm
+*.tgz
+
+# AWS
+*.pem
+*.key
+
+# Jenkins
+jenkins_home/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
